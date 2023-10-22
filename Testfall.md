@@ -196,5 +196,7 @@
 | 8 | Webbapplikationen ska visa en grafisk representation av statistiken. | 8.1 | Webbapplikationen ska visa en grafisk representation av statistiken i form av stapeldiagram med dom fem mest använda tecken, vokalerna och konsonanterna. | Tre olika stapeldiagram presenteras med top fem av tecken, vokaler och konsonanter. | Demonstrerande bild finns nedanför. Pass |
 
 ![Chart of characters]<img width="762" alt="chart-characters" src="https://github.com/AnnaFrick/lab3-application/assets/112483393/378d2bde-c089-4b65-84bc-342db972be42">
+
 ![Chart of vowels]<img width="762" alt="chart-vowels" src="https://github.com/AnnaFrick/lab3-application/assets/112483393/0898b9f3-0dab-499c-bc81-bb129262d1dd">
+
 ![Chart of consonants](<img width="762" alt="chart-consonants" src="https://github.com/AnnaFrick/lab3-application/assets/112483393/da11d97b-d404-4e15-be96-8ba6ee627256">)
