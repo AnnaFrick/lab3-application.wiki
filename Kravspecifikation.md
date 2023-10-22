@@ -1,17 +1,7 @@
-# Kravspecifikation
-
-### Funktionella krav
+## Funktionella krav
 
 De funktionella kraven är organiserade i issues på GitHub. Varje issue har en titel, en beskrivning och en checklista med punkter som ska uppfyllas. Varje punkt i checklistan är ett funktionellt krav.
 
-### Icke-funktionella krav
-
-**Webbapplikationens icke+funktionella krav är:**
-
-- Webbapplikationen ska ha ett tilltalande gränssnitt.
-- Webbapplikationen ska vara lätt att använda.
-- Webbapplikationen ska vara lätt att förstå.
-- Webbapplikationen ska vara lätt att navigera.
 
 ### Issues
 
@@ -46,3 +36,13 @@ De funktionella kraven är organiserade i issues på GitHub. Varje issue har en 
 [Issue #7](https://github.com/AnnaFrick/lab3-application/issues/7): Webbapplikationen ska vara responsiv och fungera med olika storlekar på skärm.
 
 [Issue #8](https://github.com/AnnaFrick/lab3-application/issues/8): Webbapplikationen ska visa en grafisk representation av statistiken.
+
+## Icke-funktionella krav
+
+**Webbapplikationens icke+funktionella krav är:**
+
+- Webbapplikationen ska ha ett tilltalande gränssnitt.
+- Webbapplikationen ska vara lätt att använda.
+- Webbapplikationen ska vara lätt att förstå.
+- Webbapplikationen ska vara lätt att navigera.
+
