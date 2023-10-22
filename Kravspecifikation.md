@@ -15,13 +15,11 @@ De funktionella kraven är organiserade i issues på GitHub. Varje issue har en 
 
 ### Issues
 
-[Issue #1](https://github.com/AnnaFrick/lab3-application/issues/1)
+[Issue #1](https://github.com/AnnaFrick/lab3-application/issues/1): Applikationen ska vara en webbapplikation.
 
-[Issue #2](https://github.com/AnnaFrick/lab3-application/issues/2)
+[Issue #2](https://github.com/AnnaFrick/lab3-application/issues/2): Webbapplikationen ska hantera input i form av text.
 
-- The app should manage text input from an enduser.
-
-[Issue #3](https://github.com/AnnaFrick/lab3-application/issues/3)
+[Issue #3](https://github.com/AnnaFrick/lab3-application/issues/3): Webbapplikationen ska analysera texten genom att räkna olika kategorier.
 
 - 3.1. Webbapplikationen ska räkna antal tecken i texten.
 - 3.2. Webbapplikationen ska räkna antal vokaler i texten.
@@ -29,9 +27,8 @@ De funktionella kraven är organiserade i issues på GitHub. Varje issue har en 
 - 3.4. Webbapplikationen ska räkna antal övriga tecken (till exempel siffror och skiljetecken) i texten.
 - 3.5. Webbapplikationen ska räkna antal ord i texten.
 
-[Issue #4](https://github.com/AnnaFrick/lab3-application/issues/4)
+[Issue #4](https://github.com/AnnaFrick/lab3-application/issues/4): Webbapplikationen ska visa olika vad texten innehåller inom olika kategoerier.
 
-- 4. Webbapplikationen ska visa olika vad texten innehåller inom olika kategoerier.
 - 4.1. Webbapplikationen ska visa input text.
 - 4.2. Webbapplikationen ska visa vilka vokaler som finns i texten.
 - 4.3. Webbapplikationen ska visa vilka konsonanter som finns i texten.
@@ -47,5 +44,5 @@ De funktionella kraven är organiserade i issues på GitHub. Varje issue har en 
 [Issue #6](https://github.com/AnnaFrick/lab3-application/issues/6): Webbapplikationen ska vara på engelska.
 
 [Issue #7](https://github.com/AnnaFrick/lab3-application/issues/7): Webbapplikationen ska vara responsiv och fungera med olika storlekar på skärm.
-- [ ] 7. Webbapplikationen ska vara responsiv.
-- [ ] 8. Webbapplikationen ska visa en grafisk representation av statistiken.
+
+[Issue #8](https://github.com/AnnaFrick/lab3-application/issues/8): Webbapplikationen ska visa en grafisk representation av statistiken.
